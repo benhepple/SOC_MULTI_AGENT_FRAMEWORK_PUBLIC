@@ -1,0 +1,16 @@
+# PyCharm IDE files
+.idea/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
