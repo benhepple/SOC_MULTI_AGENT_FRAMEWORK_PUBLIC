@@ -20,7 +20,7 @@ Paths and other private information have been redacted (ex. "PATH")
 
 #### Current Focus
 
-Designing and implementing all agents to get the project ready for LLM integration.
+Finalizing agents and orchestrator and implementing logging for tracking run times and errors. Then get the project ready for LLM integration.
 
 
 
