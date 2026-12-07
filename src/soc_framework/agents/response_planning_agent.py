@@ -28,5 +28,5 @@ class ResponsePlanningAgent(BaseModel):
             return ResponsePlanningOutput(
                 investigation_id=investigation_id,
                 summary="No alerts found, no response generated",
-                recomendations=[]
+                recommendations=[]
             )
